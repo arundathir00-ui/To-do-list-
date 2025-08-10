@@ -1,0 +1,113 @@
+.container {
+  max-width: 450px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px 24px 24px;
+  text-align: center;
+}
+
+.sheet-area {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.todo-img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  display: block;
+}
+
+.todo-input {
+  position: absolute;
+  top: 110px; /* Adjust this value to place the input/button on the sheet */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  width: 80%;
+  justify-content: center;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ...existing code... */
+#addTaskBtn {
+  background: #30ba30;           /* Green background */
+  border: 1.5px solid #30ba30;
+  border-radius: 6px;
+  color: #fff;                   /* White text */
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 8px 18px;
+}
+/* ...existing code... */
+#addTaskBtn:hover {
+  background: #3ce77b;           /* Lighter green on hover */
+  color: #fff;
+}
+/* ...existing code... */
+
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0 0;
+}
+
+#taskList li {
+  background: #a8a4ad;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: larger;
+  font-weight: bolder;      /* Make text bold */
+  color: #222;              /* Make text dark */
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color:antiquewhite;
+}
+
+ .tick-btn {
+    background-color: #f5eeee;
+  border: 1.5px solid #f5eeee;
+  border-radius: 6px;
+  color: #30ba30;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.tick-btn.completed {
+     background: #12cf9d;
+  color: #12cf9d;            /* Greyed out when completed */
+}
+
+.delete-btn {
+  background: #fff;
+  border: 1.5px solid #e74c3c;
+  border-radius: 6px;
+  color: #e74c3c;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.delete-btn:hover {
+  background: #e74c3c;
+  color: #fff;
+}
